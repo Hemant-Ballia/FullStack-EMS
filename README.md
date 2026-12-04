@@ -167,6 +167,6 @@ https://github.com/Hemant-Ballia/FullStack-EMS
 **Hemant Chauhan**
 
 - GitHub: https://github.com/Hemant-Ballia
-- LinkedIn: https://www.linkedin.com/in/hemant-chauhan-839a41322/
+- LinkedIn: https://www.linkedin.com/in/hemantiitia
 - Portfolio: https://hemant-app.vercel.app
 
